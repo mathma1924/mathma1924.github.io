@@ -18,7 +18,7 @@ unless Gem.win_platform?
   gem 'image_optim'
   gem 'image_optim_pack'
 end
-gem “bigdecimal"
-gem “logger”
-gem “csv”
-gem “base64"
+gem "bigdecimal"
+gem "logger"
+gem "csv"
+gem "base64"

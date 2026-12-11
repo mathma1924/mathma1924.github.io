@@ -3,7 +3,7 @@ title: Class Handout
 order: 1
 part: Assignments
 ---
-[handout](http://mathma1924.github.io/assets/handout.docx)
+See here for the [handout.](http://mathma1924.github.io/assets/handout.docx)
 
 Intro to Digital Humanities -  
 

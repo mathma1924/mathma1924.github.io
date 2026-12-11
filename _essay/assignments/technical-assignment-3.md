@@ -3,11 +3,11 @@ title: Technical Assignment 3
 order: 10
 part: Assignments
 ---
-{% include essay/feature/scrolly-media.html objectid="Coll002" %}
+{% include essay/feature/scrolly-media.html objectid="coll002" %}
 
 In this statement, Murphy says that her father's name is William C. 
 
-{% include essay/feature/scrolly-step.html objectid="Coll001" %}
+{% include essay/feature/scrolly-step.html objectid="coll001" %}
 
 I found a William C with a daughter named Margaret. This is his pension.
 
@@ -26,4 +26,4 @@ She was sent to Camp Chase and then to a prison in Massachusetts.{% include essa
 The local newspaper, responding to the curiosity the local people felt towards her, wrote a piece on her. The author described how she had attempted arson on a bridge and was "rightfully detained." Another version of her story is found in the pages of Mary Terry's diary. Terry was also a Confederate-sympathizer being held in prison. She wrote that she was trying to teach Murphy how to read and write. All of our information about Murphy has come down to us mediated through the words of other people. 
 
 {% include essay/feature/image-gallery.html
-   objectid="Coll001;Coll002;Coll003;Coll004;Coll005" %}
+   objectid="coll001;coll002;coll003;coll004;coll005" %}
